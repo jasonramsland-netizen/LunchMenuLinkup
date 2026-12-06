@@ -6,56 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:School Lunch Menu
 X-WR-CALDESC:Synced school lunch menu
 BEGIN:VEVENT
-UID:af8995186b72e8dd6069a7914fbb0fc60c8b3348@cozyla-lunch-menu
-DTSTAMP:20261129T145855Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:Lunch: Pizza Crunchers
-DESCRIPTION:Pizza Crunchers\nCheese Stuffed Crust Pizza\nYogurt+ Blueberry 
- Muffin +Cheese Stick+ Cracker\nMarinara Sauce\nGreen Beans\nFruit
-END:VEVENT
-BEGIN:VEVENT
-UID:93a0752c3ae164fef773e5b04681ad25c2a71222@cozyla-lunch-menu
-DTSTAMP:20261129T145855Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Lunch: Macaroni & Cheese
-DESCRIPTION:Macaroni & Cheese\nPepperoni Stuffed Crust Pizza\nYogurt+ Blueb
- erry Muffin +Cheese Stick+ Cracker\nBaked Beans\nFresh Fruit\nGarlic Toast
-END:VEVENT
-BEGIN:VEVENT
-UID:c886477170847f4d5fb97f0ba1ad5051d032c688@cozyla-lunch-menu
-DTSTAMP:20261129T145855Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:Lunch: Chicken Tenders + Roll
-DESCRIPTION:Chicken Tenders + Roll\nCheese Stuffed Crust Pizza\nYogurt+ Blu
- eberry Muffin +Cheese Stick+ Cracker\nSteamed Corn\nApplesauce Cup\nKetchu
- p\nLight Mayonnaise\nMustard Packet
-END:VEVENT
-BEGIN:VEVENT
-UID:60cacb765e5113c4ffb420db9a69b97dfdbadc8c@cozyla-lunch-menu
-DTSTAMP:20261129T145855Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:Lunch: Cheeseburger
-DESCRIPTION:Cheeseburger\nPepperoni Pizza Rolled Edge\nYogurt+ Blueberry Mu
- ffin +Cheese Stick+ Cracker\nSmiley Fries (6)\nDill Pickle Chips\nFresh Fr
- uit\nKetchup\nMustard Packet\nLight Mayonnaise
-END:VEVENT
-BEGIN:VEVENT
-UID:350816163e7809b76222c6179194499a3bc450f6@cozyla-lunch-menu
-DTSTAMP:20261129T145855Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Lunch: Dutch Waffle and Chicken
-DESCRIPTION:Dutch Waffle and Chicken\nCheese Stuffed Crust Pizza\nYogurt+ B
- lueberry Muffin +Cheese Stick+ Cracker\nCooked Carrots\nFruit\nKetchup\nLi
- ght Mayonnaise\nMustard Packet
-END:VEVENT
-BEGIN:VEVENT
 UID:fae39cd2cc663454c273711c01662533e2a355f6@cozyla-lunch-menu
-DTSTAMP:20261129T145855Z
+DTSTAMP:20261206T150954Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Lunch: Chicken Nuggets + Roll
@@ -65,7 +17,7 @@ DESCRIPTION:Chicken Nuggets + Roll\nCheese Rolled Edge Pizza\nYogurt+ Banan
 END:VEVENT
 BEGIN:VEVENT
 UID:37db303a040478009bece12e3cefc6090c6f982e@cozyla-lunch-menu
-DTSTAMP:20261129T145855Z
+DTSTAMP:20261206T150954Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Lunch: Beef Taco and Cheese Nachos
@@ -74,7 +26,7 @@ DESCRIPTION:Beef Taco and Cheese Nachos\nPepperoni Pizza Rolled Edge\nYogur
 END:VEVENT
 BEGIN:VEVENT
 UID:a25c6a1d40e21186eba62bef5845f6afcf34d2e4@cozyla-lunch-menu
-DTSTAMP:20261129T145855Z
+DTSTAMP:20261206T150954Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Lunch: Hot Dog on Bun
@@ -84,7 +36,7 @@ DESCRIPTION:Hot Dog on Bun\nCheese Rolled Edge Pizza\nYogurt+ Banana Muffin
 END:VEVENT
 BEGIN:VEVENT
 UID:f5f8a631b09c2aab150490858273a6a10928a0c8@cozyla-lunch-menu
-DTSTAMP:20261129T145855Z
+DTSTAMP:20261206T150954Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Lunch: Rotini with Meat Sauce
@@ -94,7 +46,7 @@ DESCRIPTION:Rotini with Meat Sauce\nPepperoni Pizza Rolled Edge\nYogurt+ Ba
 END:VEVENT
 BEGIN:VEVENT
 UID:9c136fb73f615a2d2267217ff195ee8312226188@cozyla-lunch-menu
-DTSTAMP:20261129T145855Z
+DTSTAMP:20261206T150954Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Lunch: Dutch Waffle and Chicken
@@ -104,7 +56,7 @@ DESCRIPTION:Dutch Waffle and Chicken\nCheese Rolled Edge Pizza\nYogurt+ Ban
 END:VEVENT
 BEGIN:VEVENT
 UID:227f617d37593908f0c48e80a62106bf78988f0a@cozyla-lunch-menu
-DTSTAMP:20261129T145855Z
+DTSTAMP:20261206T150954Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Lunch: French Toast Sticks and 2 Sausage Patties
@@ -114,7 +66,7 @@ DESCRIPTION:French Toast Sticks and 2 Sausage Patties\nCheese Rolled Edge P
 END:VEVENT
 BEGIN:VEVENT
 UID:e103de434d32fdf2df9786b1595c83160d5bad0f@cozyla-lunch-menu
-DTSTAMP:20261129T145855Z
+DTSTAMP:20261206T150954Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Lunch: Chicken Sandwich
@@ -124,7 +76,7 @@ DESCRIPTION:Chicken Sandwich\nPepperoni Pizza Rolled Edge\nYogurt+ Chocolat
 END:VEVENT
 BEGIN:VEVENT
 UID:2282c9f639662c1c4a334f3257e6346cf70f293f@cozyla-lunch-menu
-DTSTAMP:20261129T145855Z
+DTSTAMP:20261206T150954Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Lunch: Cheese Bosco Sticks
@@ -134,7 +86,7 @@ DESCRIPTION:Cheese Bosco Sticks\nCheese Rolled Edge Pizza\nYogurt+ Chocolat
 END:VEVENT
 BEGIN:VEVENT
 UID:a1643bd02be588326fe60b23ad012e3afc52ade0@cozyla-lunch-menu
-DTSTAMP:20261129T145855Z
+DTSTAMP:20261206T150954Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Lunch: Orange Chicken w/ Fried Rice
@@ -144,12 +96,188 @@ DESCRIPTION:Orange Chicken w/ Fried Rice\nPepperoni Pizza Rolled Edge\nYogu
 END:VEVENT
 BEGIN:VEVENT
 UID:5c567726b2169e4f204080fdfbd1f7419a2db294@cozyla-lunch-menu
-DTSTAMP:20261129T145855Z
+DTSTAMP:20261206T150954Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Lunch: Dutch Waffle and Chicken
 DESCRIPTION:Dutch Waffle and Chicken\nCheese Rolled Edge Pizza\nYogurt+ Cho
  colate Chip Muffin + Cheese Stick + Cracker\nGreen Beans\nFruit\nKetchup\n
  Mustard Packet\nLight Mayonnaise
+END:VEVENT
+BEGIN:VEVENT
+UID:a8ba97df8e14d7fc20f17a135cbe8d1eef2e8c30@cozyla-lunch-menu
+DTSTAMP:20261206T150954Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Lunch: Macaroni & Cheese
+DESCRIPTION:Macaroni & Cheese\nPepperoni Stuffed Crust Pizza\nYogurt+ Blueb
+ erry Muffin +Cheese Stick+ Cracker\nBaked Beans\nFresh Fruit\nGarlic Toast
+END:VEVENT
+BEGIN:VEVENT
+UID:927fa53275a2432ae60214626180fa98ed1f9867@cozyla-lunch-menu
+DTSTAMP:20261206T150954Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Lunch: Chicken Tenders + Roll
+DESCRIPTION:Chicken Tenders + Roll\nCheese Stuffed Crust Pizza\nYogurt+ Blu
+ eberry Muffin +Cheese Stick+ Cracker\nSteamed Corn\nApplesauce Cup\nKetchu
+ p\nLight Mayonnaise\nMustard Packet
+END:VEVENT
+BEGIN:VEVENT
+UID:2324a43a2035892b7d1e4455412c6eb096ecf4e9@cozyla-lunch-menu
+DTSTAMP:20261206T150954Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Lunch: Cheeseburger
+DESCRIPTION:Cheeseburger\nPepperoni Pizza Rolled Edge\nYogurt+ Blueberry Mu
+ ffin +Cheese Stick+ Cracker\nSmiley Fries (6)\nDill Pickle Chips\nFresh Fr
+ uit\nKetchup\nMustard Packet\nLight Mayonnaise
+END:VEVENT
+BEGIN:VEVENT
+UID:ac0b5a679ca07422725b986a5a3fe35ff664160b@cozyla-lunch-menu
+DTSTAMP:20261206T150954Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Lunch: Dutch Waffle and Chicken
+DESCRIPTION:Dutch Waffle and Chicken\nCheese Stuffed Crust Pizza\nYogurt+ B
+ lueberry Muffin +Cheese Stick+ Cracker\nCooked Carrots\nFruit\nKetchup\nLi
+ ght Mayonnaise\nMustard Packet
+END:VEVENT
+BEGIN:VEVENT
+UID:5e6dcc0bde3fa69e06c069a18bb227fd46ad55c6@cozyla-lunch-menu
+DTSTAMP:20261206T150954Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Lunch: Chicken Nuggets + Roll
+DESCRIPTION:Chicken Nuggets + Roll\nCheese Rolled Edge Pizza\nYogurt+ Banan
+ a Muffin\,+Cheese Stick+Crackers\nGreen Beans\nFruit\nKetchup\nMustard Pac
+ ket\nLight Mayonnaise
+END:VEVENT
+BEGIN:VEVENT
+UID:059b3d58c6d8d9df68f9c6156eb718b56bce77b9@cozyla-lunch-menu
+DTSTAMP:20261206T150954Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Lunch: Beef Taco and Cheese Nachos
+DESCRIPTION:Beef Taco and Cheese Nachos\nPepperoni Pizza Rolled Edge\nYogur
+ t+ Banana Muffin\,+Cheese Stick+Crackers\nRefried Beans\nFresh Fruit
+END:VEVENT
+BEGIN:VEVENT
+UID:e7fc26dce416eb63d8ef3938f08ddf2b672c5517@cozyla-lunch-menu
+DTSTAMP:20261206T150954Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Lunch: Hot Dog on Bun
+DESCRIPTION:Hot Dog on Bun\nCheese Rolled Edge Pizza\nYogurt+ Banana Muffin
+ \,+Cheese Stick+Crackers\nCrinkle Cut French Fries\nApplesauce Cup\nKetchu
+ p\nLight Mayonnaise\nMustard Packet
+END:VEVENT
+BEGIN:VEVENT
+UID:51fa0cd2c4e6781bef65fb5a203d6024c0cc045f@cozyla-lunch-menu
+DTSTAMP:20261206T150954Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Lunch: Rotini with Meat Sauce
+DESCRIPTION:Rotini with Meat Sauce\nPepperoni Pizza Rolled Edge\nYogurt+ Ba
+ nana Muffin\,+Cheese Stick+Crackers\nCooked Carrots\nFresh Fruit\nGarlic T
+ oast
+END:VEVENT
+BEGIN:VEVENT
+UID:046684bd830e66cdb21fa3c70ef17328f89e6a42@cozyla-lunch-menu
+DTSTAMP:20261206T150954Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Lunch: Dutch Waffle and Chicken
+DESCRIPTION:Dutch Waffle and Chicken\nCheese Rolled Edge Pizza\nYogurt+ Ban
+ ana Muffin\,+Cheese Stick+Crackers\nSteamed Corn\nFruit\nKetchup\nMustard 
+ Packet\nLight Mayonnaise
+END:VEVENT
+BEGIN:VEVENT
+UID:dbe023be6274d16058e05f820fb87dfa592f43b2@cozyla-lunch-menu
+DTSTAMP:20261206T150954Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Lunch: Chicken Sandwich
+DESCRIPTION:Chicken Sandwich\nPepperoni Pizza Rolled Edge\nYogurt+ Chocolat
+ e Chip Muffin + Cheese Stick + Cracker\nBaked Beans\nDill Pickle Chips\nFr
+ esh Fruit\nKetchup\nLight Mayonnaise\nMustard Packet
+END:VEVENT
+BEGIN:VEVENT
+UID:320a47d3f089bffa27f94adc8eff211a15f6ad8a@cozyla-lunch-menu
+DTSTAMP:20261206T150954Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Lunch: Cheese Bosco Sticks
+DESCRIPTION:Cheese Bosco Sticks\nCheese Rolled Edge Pizza\nYogurt+ Chocolat
+ e Chip Muffin + Cheese Stick + Cracker\nCooked Carrots\nMarinara Sauce\nAp
+ plesauce Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:9d52ca9c0095f0f02b530381e151b3065e89b175@cozyla-lunch-menu
+DTSTAMP:20261206T150954Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Lunch: Orange Chicken w/ Fried Rice
+DESCRIPTION:Orange Chicken w/ Fried Rice\nPepperoni Pizza Rolled Edge\nYogu
+ rt+ Chocolate Chip Muffin + Cheese Stick + Cracker\nSteamed Corn\nFresh Fr
+ uit
+END:VEVENT
+BEGIN:VEVENT
+UID:cbbf320c2e7c45855374ef6dc966f943a1c45f13@cozyla-lunch-menu
+DTSTAMP:20261206T150954Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Lunch: Dutch Waffle and Chicken
+DESCRIPTION:Dutch Waffle and Chicken\nCheese Rolled Edge Pizza\nYogurt+ Cho
+ colate Chip Muffin + Cheese Stick + Cracker\nGreen Beans\nFruit\nKetchup\n
+ Mustard Packet\nLight Mayonnaise
+END:VEVENT
+BEGIN:VEVENT
+UID:6eba49ae0c19cd7179749a5b2b6d9bc2c3d21966@cozyla-lunch-menu
+DTSTAMP:20261206T150954Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Lunch: Pizza Crunchers
+DESCRIPTION:Pizza Crunchers\nCheese Stuffed Crust Pizza\nYogurt+ Blueberry 
+ Muffin +Cheese Stick+ Cracker\nMarinara Sauce\nGreen Beans\nFruit
+END:VEVENT
+BEGIN:VEVENT
+UID:29f8137b5b507490af2f0a4492d7975cea88d466@cozyla-lunch-menu
+DTSTAMP:20261206T150954Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Lunch: Macaroni & Cheese
+DESCRIPTION:Macaroni & Cheese\nPepperoni Stuffed Crust Pizza\nYogurt+ Blueb
+ erry Muffin +Cheese Stick+ Cracker\nBaked Beans\nFresh Fruit\nGarlic Toast
+END:VEVENT
+BEGIN:VEVENT
+UID:492b8b6449c20550a70922b3bc493844fb16d4e6@cozyla-lunch-menu
+DTSTAMP:20261206T150954Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Lunch: Chicken Tenders + Roll
+DESCRIPTION:Chicken Tenders + Roll\nCheese Stuffed Crust Pizza\nYogurt+ Blu
+ eberry Muffin +Cheese Stick+ Cracker\nSteamed Corn\nApplesauce Cup\nKetchu
+ p\nLight Mayonnaise\nMustard Packet
+END:VEVENT
+BEGIN:VEVENT
+UID:acc990bde0273b0415ac68f45027e8741bca1bf6@cozyla-lunch-menu
+DTSTAMP:20261206T150954Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Lunch: Cheeseburger
+DESCRIPTION:Cheeseburger\nPepperoni Pizza Rolled Edge\nYogurt+ Blueberry Mu
+ ffin +Cheese Stick+ Cracker\nSmiley Fries (6)\nDill Pickle Chips\nFresh Fr
+ uit\nKetchup\nMustard Packet\nLight Mayonnaise
+END:VEVENT
+BEGIN:VEVENT
+UID:62e90c6cc8d06e7f8f67fd00711e32f08de57ea6@cozyla-lunch-menu
+DTSTAMP:20261206T150954Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Lunch: Dutch Waffle and Chicken
+DESCRIPTION:Dutch Waffle and Chicken\nCheese Stuffed Crust Pizza\nYogurt+ B
+ lueberry Muffin +Cheese Stick+ Cracker\nCooked Carrots\nFruit\nKetchup\nLi
+ ght Mayonnaise\nMustard Packet
 END:VEVENT
 END:VCALENDAR
